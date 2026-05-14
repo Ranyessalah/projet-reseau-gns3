@@ -1,0 +1,11 @@
+# Exclusions pour GNS3 et VMware
+images/
+vmware/
+builtin/
+dynamips/
+vpcs/
+*.log
+*.tmp
+*.vmdk
+*.vmsd
+*.vmx
